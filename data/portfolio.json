@@ -2,11 +2,11 @@
   "schema_version": 2,
   "mode": "PAPER ONLY",
   "starting_eur": 1000,
-  "last_run_utc": "2026-11-29T17:05:26.180683+00:00",
+  "last_run_utc": "2026-11-30T01:58:04.869583+00:00",
   "latest": {
     "capital_eur": 1000.0,
     "cash_eur": 1000.0,
-    "benchmark_eur": 775.5996,
+    "benchmark_eur": 774.2871,
     "drawdown_pct": 0.0,
     "halted": false,
     "btc_qty": 0.0,
@@ -1883,30 +1883,39 @@
       "halted": false,
       "btc_qty": 0.0,
       "eth_qty": 0.0
+    },
+    {
+      "run_utc": "2026-11-30T01:58:04.869583+00:00",
+      "capital_eur": 1000.0,
+      "cash_eur": 1000.0,
+      "benchmark_eur": 774.2871,
+      "drawdown_pct": 0.0,
+      "halted": false,
+      "btc_qty": 0.0,
+      "eth_qty": 0.0
     }
   ],
-  "operations": [],
-  "decisions": [
+  "operations": [
     {
-      "time_utc": "2026-11-21T08:00:00+00:00",
+      "time_utc": "2026-11-29T20:00:00+00:00",
       "asset": "btceur",
-      "signal": "hold",
-      "decision": "wait",
-      "reason": "Nessun incrocio; liquidità mantenuta",
-      "price": 53127.79,
-      "ma30": 56990.271333,
-      "ma100": 62759.2902
+      "side": "skip",
+      "eur": 0,
+      "price": 54831.69,
+      "qty": 0,
+      "reason": "1 candele saltate; nessun recupero fittizio"
     },
     {
-      "time_utc": "2026-11-21T08:00:00+00:00",
+      "time_utc": "2026-11-29T20:00:00+00:00",
       "asset": "etheur",
-      "signal": "hold",
-      "decision": "wait",
-      "reason": "Nessun incrocio; liquidità mantenuta",
-      "price": 1507.97,
-      "ma30": 1601.167667,
-      "ma100": 1787.8712
-    },
+      "side": "skip",
+      "eur": 0,
+      "price": 1513.17,
+      "qty": 0,
+      "reason": "1 candele saltate; nessun recupero fittizio"
+    }
+  ],
+  "decisions": [
     {
       "time_utc": "2026-11-21T12:00:00+00:00",
       "asset": "btceur",
@@ -2886,15 +2895,35 @@
       "price": 1518.34,
       "ma30": 1526.743,
       "ma100": 1589.2808
+    },
+    {
+      "time_utc": "2026-11-29T20:00:00+00:00",
+      "asset": "btceur",
+      "signal": "skip",
+      "decision": "skip",
+      "reason": "1 candele saltate",
+      "price": 54831.69,
+      "ma30": 0,
+      "ma100": 0
+    },
+    {
+      "time_utc": "2026-11-29T20:00:00+00:00",
+      "asset": "etheur",
+      "signal": "skip",
+      "decision": "skip",
+      "reason": "1 candele saltate",
+      "price": 1513.17,
+      "ma30": 0,
+      "ma100": 0
     }
   ],
   "early_entry": {
     "started_at": "2026-11-04T18:19:12.728880+00:00",
-    "last_run_utc": "2026-11-29T17:05:27.277099+00:00",
+    "last_run_utc": "2026-11-30T01:58:05.874375+00:00",
     "starting_eur": 1000,
-    "capital_eur": 985.4463,
+    "capital_eur": 985.4423,
     "cash_eur": 886.34540542,
-    "benchmark_eur": 736.304,
+    "benchmark_eur": 735.0885,
     "drawdown_pct": -1.46,
     "orders": 11,
     "halted": false,
@@ -3648,21 +3677,14 @@
         "run_utc": "2026-11-29T17:05:27.277099+00:00",
         "capital_eur": 985.4463,
         "benchmark_eur": 736.304
+      },
+      {
+        "run_utc": "2026-11-30T01:58:05.874375+00:00",
+        "capital_eur": 985.4423,
+        "benchmark_eur": 735.0885
       }
     ],
     "decisions": [
-      {
-        "time_utc": "2026-11-28T16:00:00+00:00",
-        "asset": "btceur",
-        "decision": "wait",
-        "reason": "nessuna_condizione_operativa"
-      },
-      {
-        "time_utc": "2026-11-28T16:00:00+00:00",
-        "asset": "etheur",
-        "decision": "wait",
-        "reason": "nessuna_condizione_operativa"
-      },
       {
         "time_utc": "2026-11-28T20:00:00+00:00",
         "asset": "btceur",
@@ -3722,6 +3744,18 @@
         "asset": "etheur",
         "decision": "wait",
         "reason": "nessuna_condizione_operativa"
+      },
+      {
+        "time_utc": "2026-11-29T20:00:00+00:00",
+        "asset": "btceur",
+        "decision": "skip",
+        "reason": "1 candele saltate; nessun ordine retroattivo"
+      },
+      {
+        "time_utc": "2026-11-29T20:00:00+00:00",
+        "asset": "etheur",
+        "decision": "skip",
+        "reason": "1 candele saltate; nessun ordine retroattivo"
       }
     ],
     "operations": [
