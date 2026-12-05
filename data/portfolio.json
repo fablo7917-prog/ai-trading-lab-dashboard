@@ -2,11 +2,11 @@
   "schema_version": 2,
   "mode": "PAPER ONLY",
   "starting_eur": 1000,
-  "last_run_utc": "2026-12-04T17:01:41.791900+00:00",
+  "last_run_utc": "2026-12-05T02:27:55.184348+00:00",
   "latest": {
     "capital_eur": 1000.0,
     "cash_eur": 1000.0,
-    "benchmark_eur": 606.3081,
+    "benchmark_eur": 630.7503,
     "drawdown_pct": 0.0,
     "halted": false,
     "btc_qty": 0.0,
@@ -1993,6 +1993,16 @@
       "halted": false,
       "btc_qty": 0.0,
       "eth_qty": 0.0
+    },
+    {
+      "run_utc": "2026-12-05T02:27:55.184348+00:00",
+      "capital_eur": 1000.0,
+      "cash_eur": 1000.0,
+      "benchmark_eur": 630.7503,
+      "drawdown_pct": 0.0,
+      "halted": false,
+      "btc_qty": 0.0,
+      "eth_qty": 0.0
     }
   ],
   "operations": [
@@ -3109,11 +3119,11 @@
   ],
   "early_entry": {
     "started_at": "2026-11-04T18:19:12.728880+00:00",
-    "last_run_utc": "2026-12-04T17:01:43.148240+00:00",
+    "last_run_utc": "2026-12-05T02:27:55.846602+00:00",
     "starting_eur": 1000,
     "capital_eur": 970.1387,
     "cash_eur": 970.13871581,
-    "benchmark_eur": 574.6907,
+    "benchmark_eur": 597.9393,
     "drawdown_pct": -2.99,
     "orders": 12,
     "halted": false,
@@ -3922,21 +3932,14 @@
         "run_utc": "2026-12-05T02:01:31.421667+00:00",
         "capital_eur": 970.1387,
         "benchmark_eur": 574.6907
+      },
+      {
+        "run_utc": "2026-12-05T02:27:55.846602+00:00",
+        "capital_eur": 970.1387,
+        "benchmark_eur": 597.9393
       }
     ],
     "decisions": [
-      {
-        "time_utc": "2026-12-01T00:00:00+00:00",
-        "asset": "btceur",
-        "decision": "skip",
-        "reason": "3 candele saltate; nessun ordine retroattivo"
-      },
-      {
-        "time_utc": "2026-12-01T00:00:00+00:00",
-        "asset": "etheur",
-        "decision": "skip",
-        "reason": "3 candele saltate; nessun ordine retroattivo"
-      },
       {
         "time_utc": "2026-12-02T00:00:00+00:00",
         "asset": "btceur",
@@ -3993,6 +3996,18 @@
       },
       {
         "time_utc": "2026-12-04T12:00:00+00:00",
+        "asset": "etheur",
+        "decision": "wait",
+        "reason": "nessuna_condizione_operativa"
+      },
+      {
+        "time_utc": "2026-12-04T20:00:00+00:00",
+        "asset": "btceur",
+        "decision": "wait",
+        "reason": "nessuna_condizione_operativa"
+      },
+      {
+        "time_utc": "2026-12-04T20:00:00+00:00",
         "asset": "etheur",
         "decision": "wait",
         "reason": "nessuna_condizione_operativa"
