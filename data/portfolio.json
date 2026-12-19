@@ -2,11 +2,11 @@
   "schema_version": 2,
   "mode": "PAPER ONLY",
   "starting_eur": 1000,
-  "last_run_utc": "2026-12-19T14:13:45.849191+00:00",
+  "last_run_utc": "2026-12-19T19:50:55.744742+00:00",
   "latest": {
     "capital_eur": 1000.0,
     "cash_eur": 1000.0,
-    "benchmark_eur": 680.0986,
+    "benchmark_eur": 686.0793,
     "drawdown_pct": 0.0,
     "halted": false,
     "btc_qty": 0.0,
@@ -2653,6 +2653,16 @@
       "halted": false,
       "btc_qty": 0.0,
       "eth_qty": 0.0
+    },
+    {
+      "run_utc": "2026-12-19T19:50:55.744742+00:00",
+      "capital_eur": 1000.0,
+      "cash_eur": 1000.0,
+      "benchmark_eur": 686.0793,
+      "drawdown_pct": 0.0,
+      "halted": false,
+      "btc_qty": 0.0,
+      "eth_qty": 0.0
     }
   ],
   "operations": [
@@ -2766,26 +2776,6 @@
     }
   ],
   "decisions": [
-    {
-      "time_utc": "2026-11-26T16:00:00+00:00",
-      "asset": "btceur",
-      "signal": "hold",
-      "decision": "wait",
-      "reason": "Nessun incrocio; liquidità mantenuta",
-      "price": 55291.25,
-      "ma30": 55080.801333,
-      "ma100": 58582.0548
-    },
-    {
-      "time_utc": "2026-11-26T16:00:00+00:00",
-      "asset": "etheur",
-      "signal": "hold",
-      "decision": "wait",
-      "reason": "Nessun incrocio; liquidità mantenuta",
-      "price": 1552.99,
-      "ma30": 1546.289667,
-      "ma100": 1643.5724
-    },
     {
       "time_utc": "2026-11-26T20:00:00+00:00",
       "asset": "btceur",
@@ -3765,15 +3755,35 @@
       "price": 1465.26,
       "ma30": 1335.28133333,
       "ma100": 1351.3149
+    },
+    {
+      "time_utc": "2026-12-19T12:00:00+00:00",
+      "asset": "btceur",
+      "signal": "hold",
+      "decision": "wait",
+      "reason": "nessuna_condizione_operativa",
+      "price": 44287.05,
+      "ma30": 42235.65333333,
+      "ma100": 43677.8583
+    },
+    {
+      "time_utc": "2026-12-19T12:00:00+00:00",
+      "asset": "etheur",
+      "signal": "hold",
+      "decision": "wait",
+      "reason": "nessuna_condizione_operativa",
+      "price": 1464.16,
+      "ma30": 1338.834,
+      "ma100": 1350.785
     }
   ],
   "early_entry": {
     "started_at": "2026-11-04T18:19:12.728880+00:00",
-    "last_run_utc": "2026-12-19T14:13:46.814094+00:00",
+    "last_run_utc": "2026-12-19T19:50:57.876046+00:00",
     "starting_eur": 1000,
     "capital_eur": 970.1387,
     "cash_eur": 970.13871581,
-    "benchmark_eur": 644.2668,
+    "benchmark_eur": 649.8967,
     "drawdown_pct": -2.99,
     "orders": 12,
     "halted": false,
@@ -4912,22 +4922,15 @@
         "run_utc": "2026-12-19T18:45:25.116444+00:00",
         "capital_eur": 970.1387,
         "benchmark_eur": 644.2668
+      },
+      {
+        "run_utc": "2026-12-19T19:50:57.876046+00:00",
+        "capital_eur": 970.1387,
+        "benchmark_eur": 649.8967
       }
     ],
     "decisions": [
       {
-        "time_utc": "2026-12-17T16:00:00+00:00",
-        "asset": "btceur",
-        "decision": "wait",
-        "reason": "nessuna_condizione_operativa"
-      },
-      {
-        "time_utc": "2026-12-17T16:00:00+00:00",
-        "asset": "etheur",
-        "decision": "wait",
-        "reason": "nessuna_condizione_operativa"
-      },
-      {
         "time_utc": "2026-12-18T00:00:00+00:00",
         "asset": "btceur",
         "decision": "wait",
@@ -4983,6 +4986,18 @@
       },
       {
         "time_utc": "2026-12-19T08:00:00+00:00",
+        "asset": "etheur",
+        "decision": "wait",
+        "reason": "nessuna_condizione_operativa"
+      },
+      {
+        "time_utc": "2026-12-19T12:00:00+00:00",
+        "asset": "btceur",
+        "decision": "wait",
+        "reason": "nessuna_condizione_operativa"
+      },
+      {
+        "time_utc": "2026-12-19T12:00:00+00:00",
         "asset": "etheur",
         "decision": "wait",
         "reason": "nessuna_condizione_operativa"
