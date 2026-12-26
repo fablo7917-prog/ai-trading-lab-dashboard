@@ -6,7 +6,7 @@
   "latest": {
     "capital_eur": 983.4129,
     "cash_eur": 983.41287159,
-    "benchmark_eur": 703.1759,
+    "benchmark_eur": 701.3998,
     "drawdown_pct": -1.76,
     "halted": false,
     "btc_qty": 0.0,
@@ -3183,6 +3183,16 @@
       "halted": false,
       "btc_qty": 0.0,
       "eth_qty": 0.0
+    },
+    {
+      "run_utc": "2026-12-26T23:57:23.840332+00:00",
+      "capital_eur": 983.4129,
+      "cash_eur": 983.4129,
+      "benchmark_eur": 701.3998,
+      "drawdown_pct": -1.76,
+      "halted": false,
+      "btc_qty": 0.0,
+      "eth_qty": 0.0
     }
   ],
   "operations": [
@@ -4319,10 +4329,10 @@
     "started_at": "2026-11-04T18:19:12.728880+00:00",
     "last_run_utc": "2026-12-26T23:41:18.650055+00:00",
     "starting_eur": 1000,
-    "capital_eur": 962.6259,
+    "capital_eur": 962.2554,
     "cash_eur": 860.43618316,
-    "benchmark_eur": 666.3756,
-    "drawdown_pct": -3.74,
+    "benchmark_eur": 664.6753,
+    "drawdown_pct": -3.77,
     "orders": 15,
     "halted": false,
     "history": [
@@ -5725,6 +5735,11 @@
         "run_utc": "2026-12-26T23:41:18.650055+00:00",
         "capital_eur": 962.6259,
         "benchmark_eur": 666.3756
+      },
+      {
+        "run_utc": "2026-12-26T23:57:23.840332+00:00",
+        "capital_eur": 962.2554,
+        "benchmark_eur": 664.6753
       }
     ],
     "decisions": [
